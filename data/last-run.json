@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01",
- "time": "05:46 ET",
- "event": "workflow_dispatch",
- "result": "CHANGED: logged 6 result(s) for 2026-11-30; loaded 9 game(s) for 2026-12-01; leaders for 18 team(s); team stats for 32 team(s); standings for 32 team(s); race thru 2026-11-30 (435 games); playoff odds over 909 games; lines found for 9/9 game(s)"
+ "date": "2026-12-02",
+ "time": "01:12 ET",
+ "event": "schedule",
+ "result": "CHANGED: logged 9 result(s) for 2026-12-01; loaded 3 game(s) for 2026-12-02; leaders for 6 team(s); team stats for 32 team(s); standings for 32 team(s); race thru 2026-12-01 (444 games); playoff odds over 900 games; lines found for 3/3 game(s)"
 }
