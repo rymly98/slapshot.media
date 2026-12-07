@@ -1,43 +1,43 @@
 {
- "asof": "2026-11-22T11:04:49.380018",
+ "asof": "2026-12-07T12:12:27.173733",
  "teams": {
   "ANA": {
    "g": {
-    "n": 21,
+    "n": 25,
     "who": [
      {
       "first": "Cutter",
       "last": "Gauthier",
-      "gp": 23,
-      "g": 21,
-      "a": 9,
-      "p": 30
+      "gp": 30,
+      "g": 25,
+      "a": 12,
+      "p": 37
      }
     ]
    },
    "a": {
-    "n": 24,
+    "n": 30,
     "who": [
      {
       "first": "Jackson",
       "last": "LaCombe",
-      "gp": 24,
-      "g": 1,
-      "a": 24,
-      "p": 25
+      "gp": 31,
+      "g": 2,
+      "a": 30,
+      "p": 32
      }
     ]
    },
    "p": {
-    "n": 30,
+    "n": 37,
     "who": [
      {
       "first": "Cutter",
       "last": "Gauthier",
-      "gp": 23,
-      "g": 21,
-      "a": 9,
-      "p": 30
+      "gp": 30,
+      "g": 25,
+      "a": 12,
+      "p": 37
      }
     ]
    }
@@ -49,15 +49,15 @@
      {
       "first": "David",
       "last": "Pastrnak",
-      "gp": 23,
+      "gp": 26,
       "g": 11,
-      "a": 20,
-      "p": 31
+      "a": 22,
+      "p": 33
      },
      {
       "first": "Elias",
       "last": "Lindholm",
-      "gp": 23,
+      "gp": 26,
       "g": 11,
       "a": 11,
       "p": 22
@@ -65,105 +65,56 @@
     ]
    },
    "a": {
-    "n": 20,
+    "n": 22,
     "who": [
      {
       "first": "David",
       "last": "Pastrnak",
-      "gp": 23,
+      "gp": 26,
       "g": 11,
-      "a": 20,
-      "p": 31
+      "a": 22,
+      "p": 33
      }
     ]
    },
    "p": {
-    "n": 31,
+    "n": 33,
     "who": [
      {
       "first": "David",
       "last": "Pastrnak",
-      "gp": 23,
+      "gp": 26,
       "g": 11,
-      "a": 20,
-      "p": 31
+      "a": 22,
+      "p": 33
      }
     ]
    }
   },
   "BUF": {
    "g": {
-    "n": 15,
+    "n": 17,
     "who": [
      {
       "first": "Tage",
       "last": "Thompson",
-      "gp": 23,
-      "g": 15,
-      "a": 11,
-      "p": 26
+      "gp": 30,
+      "g": 17,
+      "a": 15,
+      "p": 32
      }
     ]
    },
    "a": {
-    "n": 15,
+    "n": 20,
     "who": [
      {
       "first": "Zach",
       "last": "Benson",
-      "gp": 23,
-      "g": 3,
-      "a": 15,
-      "p": 18
-     }
-    ]
-   },
-   "p": {
-    "n": 26,
-    "who": [
-     {
-      "first": "Tage",
-      "last": "Thompson",
-      "gp": 23,
-      "g": 15,
-      "a": 11,
-      "p": 26
-     }
-    ]
-   }
-  },
-  "CAR": {
-   "g": {
-    "n": 13,
-    "who": [
-     {
-      "first": "Sebastian",
-      "last": "Aho",
-      "gp": 23,
-      "g": 13,
-      "a": 19,
-      "p": 32
-     },
-     {
-      "first": "Andrei",
-      "last": "Svechnikov",
-      "gp": 23,
-      "g": 13,
-      "a": 10,
-      "p": 23
-     }
-    ]
-   },
-   "a": {
-    "n": 19,
-    "who": [
-     {
-      "first": "Sebastian",
-      "last": "Aho",
-      "gp": 23,
-      "g": 13,
-      "a": 19,
-      "p": 32
+      "gp": 28,
+      "g": 8,
+      "a": 20,
+      "p": 28
      }
     ]
    },
@@ -171,204 +122,65 @@
     "n": 32,
     "who": [
      {
+      "first": "Tage",
+      "last": "Thompson",
+      "gp": 30,
+      "g": 17,
+      "a": 15,
+      "p": 32
+     }
+    ]
+   }
+  },
+  "CAR": {
+   "g": {
+    "n": 15,
+    "who": [
+     {
       "first": "Sebastian",
       "last": "Aho",
-      "gp": 23,
-      "g": 13,
-      "a": 19,
-      "p": 32
+      "gp": 29,
+      "g": 15,
+      "a": 23,
+      "p": 38
+     }
+    ]
+   },
+   "a": {
+    "n": 23,
+    "who": [
+     {
+      "first": "Sebastian",
+      "last": "Aho",
+      "gp": 29,
+      "g": 15,
+      "a": 23,
+      "p": 38
+     }
+    ]
+   },
+   "p": {
+    "n": 38,
+    "who": [
+     {
+      "first": "Sebastian",
+      "last": "Aho",
+      "gp": 29,
+      "g": 15,
+      "a": 23,
+      "p": 38
      }
     ]
    }
   },
   "CBJ": {
    "g": {
-    "n": 9,
-    "who": [
-     {
-      "first": "Kent",
-      "last": "Johnson",
-      "gp": 21,
-      "g": 9,
-      "a": 13,
-      "p": 22
-     }
-    ]
-   },
-   "a": {
-    "n": 15,
-    "who": [
-     {
-      "first": "Zach",
-      "last": "Werenski",
-      "gp": 21,
-      "g": 5,
-      "a": 15,
-      "p": 20
-     }
-    ]
-   },
-   "p": {
-    "n": 22,
-    "who": [
-     {
-      "first": "Kent",
-      "last": "Johnson",
-      "gp": 21,
-      "g": 9,
-      "a": 13,
-      "p": 22
-     }
-    ]
-   }
-  },
-  "CGY": {
-   "g": {
-    "n": 7,
-    "who": [
-     {
-      "first": "Joel",
-      "last": "Farabee",
-      "gp": 24,
-      "g": 7,
-      "a": 11,
-      "p": 18
-     }
-    ]
-   },
-   "a": {
-    "n": 11,
-    "who": [
-     {
-      "first": "Joel",
-      "last": "Farabee",
-      "gp": 24,
-      "g": 7,
-      "a": 11,
-      "p": 18
-     },
-     {
-      "first": "Matt",
-      "last": "Coronato",
-      "gp": 24,
-      "g": 5,
-      "a": 11,
-      "p": 16
-     }
-    ]
-   },
-   "p": {
-    "n": 18,
-    "who": [
-     {
-      "first": "Joel",
-      "last": "Farabee",
-      "gp": 24,
-      "g": 7,
-      "a": 11,
-      "p": 18
-     }
-    ]
-   }
-  },
-  "CHI": {
-   "g": {
-    "n": 11,
-    "who": [
-     {
-      "first": "Frank",
-      "last": "Nazar",
-      "gp": 21,
-      "g": 11,
-      "a": 3,
-      "p": 14
-     }
-    ]
-   },
-   "a": {
-    "n": 15,
-    "who": [
-     {
-      "first": "Sam",
-      "last": "Rinzel",
-      "gp": 22,
-      "g": 2,
-      "a": 15,
-      "p": 17
-     }
-    ]
-   },
-   "p": {
-    "n": 18,
-    "who": [
-     {
-      "first": "Connor",
-      "last": "Bedard",
-      "gp": 15,
-      "g": 7,
-      "a": 11,
-      "p": 18
-     }
-    ]
-   }
-  },
-  "COL": {
-   "g": {
-    "n": 15,
-    "who": [
-     {
-      "first": "Artturi",
-      "last": "Lehkonen",
-      "gp": 23,
-      "g": 15,
-      "a": 6,
-      "p": 21
-     }
-    ]
-   },
-   "a": {
-    "n": 20,
-    "who": [
-     {
-      "first": "Nathan",
-      "last": "MacKinnon",
-      "gp": 20,
-      "g": 10,
-      "a": 20,
-      "p": 30
-     }
-    ]
-   },
-   "p": {
-    "n": 30,
-    "who": [
-     {
-      "first": "Nathan",
-      "last": "MacKinnon",
-      "gp": 20,
-      "g": 10,
-      "a": 20,
-      "p": 30
-     }
-    ]
-   }
-  },
-  "DAL": {
-   "g": {
     "n": 10,
     "who": [
      {
-      "first": "Mikko",
-      "last": "Rantanen",
-      "gp": 22,
-      "g": 10,
-      "a": 17,
-      "p": 27
-     },
-     {
-      "first": "Jason",
-      "last": "Robertson",
-      "gp": 22,
+      "first": "Kent",
+      "last": "Johnson",
+      "gp": 27,
       "g": 10,
       "a": 16,
       "p": 26
@@ -376,241 +188,469 @@
     ]
    },
    "a": {
-    "n": 17,
+    "n": 19,
     "who": [
      {
-      "first": "Mikko",
-      "last": "Rantanen",
-      "gp": 22,
-      "g": 10,
-      "a": 17,
-      "p": 27
+      "first": "Zach",
+      "last": "Werenski",
+      "gp": 27,
+      "g": 6,
+      "a": 19,
+      "p": 25
      }
     ]
    },
    "p": {
-    "n": 27,
+    "n": 26,
+    "who": [
+     {
+      "first": "Kent",
+      "last": "Johnson",
+      "gp": 27,
+      "g": 10,
+      "a": 16,
+      "p": 26
+     }
+    ]
+   }
+  },
+  "CGY": {
+   "g": {
+    "n": 9,
+    "who": [
+     {
+      "first": "Joel",
+      "last": "Farabee",
+      "gp": 31,
+      "g": 9,
+      "a": 15,
+      "p": 24
+     }
+    ]
+   },
+   "a": {
+    "n": 15,
+    "who": [
+     {
+      "first": "Joel",
+      "last": "Farabee",
+      "gp": 31,
+      "g": 9,
+      "a": 15,
+      "p": 24
+     }
+    ]
+   },
+   "p": {
+    "n": 24,
+    "who": [
+     {
+      "first": "Joel",
+      "last": "Farabee",
+      "gp": 31,
+      "g": 9,
+      "a": 15,
+      "p": 24
+     }
+    ]
+   }
+  },
+  "CHI": {
+   "g": {
+    "n": 15,
+    "who": [
+     {
+      "first": "Roman",
+      "last": "Kantserov",
+      "gp": 31,
+      "g": 15,
+      "a": 8,
+      "p": 23
+     }
+    ]
+   },
+   "a": {
+    "n": 17,
+    "who": [
+     {
+      "first": "Sam",
+      "last": "Rinzel",
+      "gp": 30,
+      "g": 2,
+      "a": 17,
+      "p": 19
+     }
+    ]
+   },
+   "p": {
+    "n": 23,
+    "who": [
+     {
+      "first": "Roman",
+      "last": "Kantserov",
+      "gp": 31,
+      "g": 15,
+      "a": 8,
+      "p": 23
+     }
+    ]
+   }
+  },
+  "COL": {
+   "g": {
+    "n": 20,
+    "who": [
+     {
+      "first": "Artturi",
+      "last": "Lehkonen",
+      "gp": 29,
+      "g": 20,
+      "a": 10,
+      "p": 30
+     }
+    ]
+   },
+   "a": {
+    "n": 22,
+    "who": [
+     {
+      "first": "Cale",
+      "last": "Makar",
+      "gp": 25,
+      "g": 7,
+      "a": 22,
+      "p": 29
+     }
+    ]
+   },
+   "p": {
+    "n": 30,
+    "who": [
+     {
+      "first": "Artturi",
+      "last": "Lehkonen",
+      "gp": 29,
+      "g": 20,
+      "a": 10,
+      "p": 30
+     },
+     {
+      "first": "Nathan",
+      "last": "MacKinnon",
+      "gp": 20,
+      "g": 10,
+      "a": 20,
+      "p": 30
+     },
+     {
+      "first": "Martin",
+      "last": "Necas",
+      "gp": 25,
+      "g": 11,
+      "a": 19,
+      "p": 30
+     }
+    ]
+   }
+  },
+  "DAL": {
+   "g": {
+    "n": 15,
     "who": [
      {
       "first": "Mikko",
       "last": "Rantanen",
-      "gp": 22,
-      "g": 10,
-      "a": 17,
-      "p": 27
+      "gp": 29,
+      "g": 15,
+      "a": 22,
+      "p": 37
+     },
+     {
+      "first": "Jason",
+      "last": "Robertson",
+      "gp": 29,
+      "g": 15,
+      "a": 22,
+      "p": 37
+     }
+    ]
+   },
+   "a": {
+    "n": 22,
+    "who": [
+     {
+      "first": "Mikko",
+      "last": "Rantanen",
+      "gp": 29,
+      "g": 15,
+      "a": 22,
+      "p": 37
+     },
+     {
+      "first": "Jason",
+      "last": "Robertson",
+      "gp": 29,
+      "g": 15,
+      "a": 22,
+      "p": 37
+     }
+    ]
+   },
+   "p": {
+    "n": 37,
+    "who": [
+     {
+      "first": "Mikko",
+      "last": "Rantanen",
+      "gp": 29,
+      "g": 15,
+      "a": 22,
+      "p": 37
+     },
+     {
+      "first": "Jason",
+      "last": "Robertson",
+      "gp": 29,
+      "g": 15,
+      "a": 22,
+      "p": 37
      }
     ]
    }
   },
   "DET": {
    "g": {
-    "n": 9,
+    "n": 11,
     "who": [
      {
       "first": "Lucas",
       "last": "Raymond",
-      "gp": 23,
-      "g": 9,
-      "a": 13,
-      "p": 22
+      "gp": 29,
+      "g": 11,
+      "a": 16,
+      "p": 27
+     },
+     {
+      "first": "Emmitt",
+      "last": "Finnie",
+      "gp": 29,
+      "g": 11,
+      "a": 5,
+      "p": 16
      }
     ]
    },
    "a": {
-    "n": 13,
+    "n": 16,
     "who": [
      {
       "first": "Lucas",
       "last": "Raymond",
-      "gp": 23,
-      "g": 9,
-      "a": 13,
-      "p": 22
+      "gp": 29,
+      "g": 11,
+      "a": 16,
+      "p": 27
+     },
+     {
+      "first": "Moritz",
+      "last": "Seider",
+      "gp": 29,
+      "g": 1,
+      "a": 16,
+      "p": 17
      }
     ]
    },
    "p": {
-    "n": 22,
+    "n": 27,
     "who": [
      {
       "first": "Lucas",
       "last": "Raymond",
-      "gp": 23,
-      "g": 9,
-      "a": 13,
-      "p": 22
+      "gp": 29,
+      "g": 11,
+      "a": 16,
+      "p": 27
      }
     ]
    }
   },
   "EDM": {
    "g": {
-    "n": 22,
+    "n": 28,
     "who": [
      {
       "first": "Leon",
       "last": "Draisaitl",
-      "gp": 25,
-      "g": 22,
-      "a": 24,
-      "p": 46
+      "gp": 32,
+      "g": 28,
+      "a": 28,
+      "p": 56
      }
     ]
    },
    "a": {
-    "n": 44,
+    "n": 51,
     "who": [
      {
       "first": "Connor",
       "last": "McDavid",
-      "gp": 25,
-      "g": 13,
-      "a": 44,
-      "p": 57
+      "gp": 32,
+      "g": 18,
+      "a": 51,
+      "p": 69
      }
     ]
    },
    "p": {
-    "n": 57,
+    "n": 69,
     "who": [
      {
       "first": "Connor",
       "last": "McDavid",
-      "gp": 25,
-      "g": 13,
-      "a": 44,
-      "p": 57
+      "gp": 32,
+      "g": 18,
+      "a": 51,
+      "p": 69
      }
     ]
    }
   },
   "FLA": {
    "g": {
-    "n": 12,
+    "n": 13,
     "who": [
+     {
+      "first": "Brady",
+      "last": "Tkachuk",
+      "gp": 30,
+      "g": 13,
+      "a": 15,
+      "p": 28
+     },
      {
       "first": "Sam",
       "last": "Reinhart",
-      "gp": 24,
-      "g": 12,
-      "a": 11,
-      "p": 23
+      "gp": 30,
+      "g": 13,
+      "a": 14,
+      "p": 27
+     },
+     {
+      "first": "Sam",
+      "last": "Bennett",
+      "gp": 30,
+      "g": 13,
+      "a": 9,
+      "p": 22
      }
     ]
    },
    "a": {
-    "n": 25,
+    "n": 30,
     "who": [
      {
       "first": "Matthew",
       "last": "Tkachuk",
-      "gp": 24,
+      "gp": 30,
       "g": 7,
-      "a": 25,
-      "p": 32
+      "a": 30,
+      "p": 37
      }
     ]
    },
    "p": {
-    "n": 32,
+    "n": 37,
     "who": [
      {
       "first": "Matthew",
       "last": "Tkachuk",
-      "gp": 24,
+      "gp": 30,
       "g": 7,
-      "a": 25,
-      "p": 32
+      "a": 30,
+      "p": 37
      }
     ]
    }
   },
   "LAK": {
    "g": {
-    "n": 8,
-    "who": [
-     {
-      "first": "Artemi",
-      "last": "Panarin",
-      "gp": 17,
-      "g": 8,
-      "a": 11,
-      "p": 19
-     }
-    ]
-   },
-   "a": {
     "n": 11,
     "who": [
      {
       "first": "Artemi",
       "last": "Panarin",
-      "gp": 17,
-      "g": 8,
-      "a": 11,
-      "p": 19
-     },
-     {
-      "first": "Brandt",
-      "last": "Clarke",
-      "gp": 21,
-      "g": 3,
-      "a": 11,
-      "p": 14
+      "gp": 23,
+      "g": 11,
+      "a": 17,
+      "p": 28
      }
     ]
    },
-   "p": {
-    "n": 19,
+   "a": {
+    "n": 17,
     "who": [
      {
       "first": "Artemi",
       "last": "Panarin",
-      "gp": 17,
-      "g": 8,
-      "a": 11,
-      "p": 19
+      "gp": 23,
+      "g": 11,
+      "a": 17,
+      "p": 28
+     }
+    ]
+   },
+   "p": {
+    "n": 28,
+    "who": [
+     {
+      "first": "Artemi",
+      "last": "Panarin",
+      "gp": 23,
+      "g": 11,
+      "a": 17,
+      "p": 28
      }
     ]
    }
   },
   "MIN": {
    "g": {
-    "n": 18,
+    "n": 20,
     "who": [
      {
       "first": "Kirill",
       "last": "Kaprizov",
-      "gp": 25,
-      "g": 18,
-      "a": 27,
-      "p": 45
+      "gp": 32,
+      "g": 20,
+      "a": 31,
+      "p": 51
      }
     ]
    },
    "a": {
-    "n": 27,
+    "n": 31,
     "who": [
      {
       "first": "Kirill",
       "last": "Kaprizov",
-      "gp": 25,
-      "g": 18,
-      "a": 27,
-      "p": 45
+      "gp": 32,
+      "g": 20,
+      "a": 31,
+      "p": 51
      }
     ]
    },
    "p": {
-    "n": 45,
+    "n": 51,
     "who": [
      {
       "first": "Kirill",
       "last": "Kaprizov",
-      "gp": 25,
-      "g": 18,
-      "a": 27,
-      "p": 45
+      "gp": 32,
+      "g": 20,
+      "a": 31,
+      "p": 51
      }
     ]
    }
@@ -620,94 +660,20 @@
     "n": 12,
     "who": [
      {
-      "first": "Cole",
-      "last": "Caufield",
-      "gp": 24,
-      "g": 12,
-      "a": 8,
-      "p": 20
-     }
-    ]
-   },
-   "a": {
-    "n": 19,
-    "who": [
-     {
-      "first": "Lane",
-      "last": "Hutson",
-      "gp": 24,
-      "g": 5,
-      "a": 19,
-      "p": 24
-     }
-    ]
-   },
-   "p": {
-    "n": 24,
-    "who": [
-     {
-      "first": "Lane",
-      "last": "Hutson",
-      "gp": 24,
-      "g": 5,
-      "a": 19,
-      "p": 24
-     }
-    ]
-   }
-  },
-  "NJD": {
-   "g": {
-    "n": 10,
-    "who": [
-     {
-      "first": "Jack",
-      "last": "Hughes",
-      "gp": 23,
-      "g": 10,
-      "a": 19,
-      "p": 29
-     }
-    ]
-   },
-   "a": {
-    "n": 19,
-    "who": [
-     {
-      "first": "Jack",
-      "last": "Hughes",
-      "gp": 23,
-      "g": 10,
-      "a": 19,
-      "p": 29
-     }
-    ]
-   },
-   "p": {
-    "n": 29,
-    "who": [
-     {
-      "first": "Jack",
-      "last": "Hughes",
-      "gp": 23,
-      "g": 10,
-      "a": 19,
-      "p": 29
-     }
-    ]
-   }
-  },
-  "NSH": {
-   "g": {
-    "n": 12,
-    "who": [
-     {
-      "first": "Steven",
-      "last": "Stamkos",
-      "gp": 23,
+      "first": "Nick",
+      "last": "Suzuki",
+      "gp": 25,
       "g": 12,
       "a": 12,
       "p": 24
+     },
+     {
+      "first": "Cole",
+      "last": "Caufield",
+      "gp": 31,
+      "g": 12,
+      "a": 9,
+      "p": 21
      }
     ]
    },
@@ -715,40 +681,122 @@
     "n": 21,
     "who": [
      {
-      "first": "Roman",
-      "last": "Josi",
-      "gp": 23,
-      "g": 2,
+      "first": "Lane",
+      "last": "Hutson",
+      "gp": 31,
+      "g": 5,
       "a": 21,
-      "p": 23
+      "p": 26
      }
     ]
    },
    "p": {
+    "n": 26,
+    "who": [
+     {
+      "first": "Lane",
+      "last": "Hutson",
+      "gp": 31,
+      "g": 5,
+      "a": 21,
+      "p": 26
+     }
+    ]
+   }
+  },
+  "NJD": {
+   "g": {
+    "n": 15,
+    "who": [
+     {
+      "first": "Jack",
+      "last": "Hughes",
+      "gp": 30,
+      "g": 15,
+      "a": 27,
+      "p": 42
+     }
+    ]
+   },
+   "a": {
+    "n": 27,
+    "who": [
+     {
+      "first": "Jack",
+      "last": "Hughes",
+      "gp": 30,
+      "g": 15,
+      "a": 27,
+      "p": 42
+     }
+    ]
+   },
+   "p": {
+    "n": 42,
+    "who": [
+     {
+      "first": "Jack",
+      "last": "Hughes",
+      "gp": 30,
+      "g": 15,
+      "a": 27,
+      "p": 42
+     }
+    ]
+   }
+  },
+  "NSH": {
+   "g": {
+    "n": 17,
+    "who": [
+     {
+      "first": "Steven",
+      "last": "Stamkos",
+      "gp": 30,
+      "g": 17,
+      "a": 15,
+      "p": 32
+     }
+    ]
+   },
+   "a": {
     "n": 25,
+    "who": [
+     {
+      "first": "Roman",
+      "last": "Josi",
+      "gp": 30,
+      "g": 6,
+      "a": 25,
+      "p": 31
+     }
+    ]
+   },
+   "p": {
+    "n": 35,
     "who": [
      {
       "first": "Filip",
       "last": "Forsberg",
-      "gp": 23,
-      "g": 9,
-      "a": 16,
-      "p": 25
+      "gp": 30,
+      "g": 12,
+      "a": 23,
+      "p": 35
      }
     ]
    }
   },
   "NYI": {
    "g": {
-    "n": 10,
+    "n": 11,
     "who": [
      {
       "first": "Simon",
       "last": "Holmstrom",
-      "gp": 22,
-      "g": 10,
-      "a": 8,
-      "p": 18
+      "gp": 29,
+      "g": 11,
+      "a": 11,
+      "p": 22
      }
     ]
    },
@@ -758,7 +806,7 @@
      {
       "first": "Matthew",
       "last": "Schaefer",
-      "gp": 22,
+      "gp": 29,
       "g": 9,
       "a": 17,
       "p": 26
@@ -771,7 +819,7 @@
      {
       "first": "Matthew",
       "last": "Schaefer",
-      "gp": 22,
+      "gp": 29,
       "g": 9,
       "a": 17,
       "p": 26
@@ -781,27 +829,191 @@
   },
   "NYR": {
    "g": {
-    "n": 10,
+    "n": 11,
     "who": [
      {
       "first": "Alexis",
       "last": "Lafreni\u00e8re",
-      "gp": 22,
-      "g": 10,
-      "a": 12,
-      "p": 22
+      "gp": 29,
+      "g": 11,
+      "a": 16,
+      "p": 27
      }
     ]
    },
    "a": {
-    "n": 22,
+    "n": 28,
     "who": [
      {
       "first": "Adam",
       "last": "Fox",
-      "gp": 22,
+      "gp": 28,
       "g": 2,
-      "a": 22,
+      "a": 28,
+      "p": 30
+     }
+    ]
+   },
+   "p": {
+    "n": 30,
+    "who": [
+     {
+      "first": "Adam",
+      "last": "Fox",
+      "gp": 28,
+      "g": 2,
+      "a": 28,
+      "p": 30
+     }
+    ]
+   }
+  },
+  "OTT": {
+   "g": {
+    "n": 16,
+    "who": [
+     {
+      "first": "Tim",
+      "last": "St\u00fctzle",
+      "gp": 32,
+      "g": 16,
+      "a": 21,
+      "p": 37
+     }
+    ]
+   },
+   "a": {
+    "n": 21,
+    "who": [
+     {
+      "first": "Tim",
+      "last": "St\u00fctzle",
+      "gp": 32,
+      "g": 16,
+      "a": 21,
+      "p": 37
+     }
+    ]
+   },
+   "p": {
+    "n": 37,
+    "who": [
+     {
+      "first": "Tim",
+      "last": "St\u00fctzle",
+      "gp": 32,
+      "g": 16,
+      "a": 21,
+      "p": 37
+     }
+    ]
+   }
+  },
+  "PHI": {
+   "g": {
+    "n": 13,
+    "who": [
+     {
+      "first": "Matvei",
+      "last": "Michkov",
+      "gp": 30,
+      "g": 13,
+      "a": 10,
+      "p": 23
+     }
+    ]
+   },
+   "a": {
+    "n": 15,
+    "who": [
+     {
+      "first": "Jamie",
+      "last": "Drysdale",
+      "gp": 32,
+      "g": 3,
+      "a": 15,
+      "p": 18
+     }
+    ]
+   },
+   "p": {
+    "n": 23,
+    "who": [
+     {
+      "first": "Matvei",
+      "last": "Michkov",
+      "gp": 30,
+      "g": 13,
+      "a": 10,
+      "p": 23
+     }
+    ]
+   }
+  },
+  "PIT": {
+   "g": {
+    "n": 11,
+    "who": [
+     {
+      "first": "Tommy",
+      "last": "Novak",
+      "gp": 30,
+      "g": 11,
+      "a": 9,
+      "p": 20
+     }
+    ]
+   },
+   "a": {
+    "n": 23,
+    "who": [
+     {
+      "first": "Erik",
+      "last": "Karlsson",
+      "gp": 30,
+      "g": 3,
+      "a": 23,
+      "p": 26
+     }
+    ]
+   },
+   "p": {
+    "n": 28,
+    "who": [
+     {
+      "first": "Evgeni",
+      "last": "Malkin",
+      "gp": 26,
+      "g": 10,
+      "a": 18,
+      "p": 28
+     }
+    ]
+   }
+  },
+  "SEA": {
+   "g": {
+    "n": 10,
+    "who": [
+     {
+      "first": "Jordan",
+      "last": "Eberle",
+      "gp": 28,
+      "g": 10,
+      "a": 9,
+      "p": 19
+     }
+    ]
+   },
+   "a": {
+    "n": 16,
+    "who": [
+     {
+      "first": "Brandon",
+      "last": "Montour",
+      "gp": 27,
+      "g": 8,
+      "a": 16,
       "p": 24
      }
     ]
@@ -810,350 +1022,121 @@
     "n": 24,
     "who": [
      {
-      "first": "Adam",
-      "last": "Fox",
-      "gp": 22,
-      "g": 2,
-      "a": 22,
-      "p": 24
-     }
-    ]
-   }
-  },
-  "OTT": {
-   "g": {
-    "n": 13,
-    "who": [
-     {
-      "first": "Tim",
-      "last": "St\u00fctzle",
-      "gp": 24,
-      "g": 13,
-      "a": 18,
-      "p": 31
-     }
-    ]
-   },
-   "a": {
-    "n": 18,
-    "who": [
-     {
-      "first": "Tim",
-      "last": "St\u00fctzle",
-      "gp": 24,
-      "g": 13,
-      "a": 18,
-      "p": 31
-     }
-    ]
-   },
-   "p": {
-    "n": 31,
-    "who": [
-     {
-      "first": "Tim",
-      "last": "St\u00fctzle",
-      "gp": 24,
-      "g": 13,
-      "a": 18,
-      "p": 31
-     }
-    ]
-   }
-  },
-  "PHI": {
-   "g": {
-    "n": 11,
-    "who": [
-     {
-      "first": "Matvei",
-      "last": "Michkov",
-      "gp": 26,
-      "g": 11,
-      "a": 9,
-      "p": 20
-     }
-    ]
-   },
-   "a": {
-    "n": 12,
-    "who": [
-     {
-      "first": "Jamie",
-      "last": "Drysdale",
-      "gp": 26,
-      "g": 3,
-      "a": 12,
-      "p": 15
-     }
-    ]
-   },
-   "p": {
-    "n": 20,
-    "who": [
-     {
-      "first": "Matvei",
-      "last": "Michkov",
-      "gp": 26,
-      "g": 11,
-      "a": 9,
-      "p": 20
-     }
-    ]
-   }
-  },
-  "PIT": {
-   "g": {
-    "n": 8,
-    "who": [
-     {
-      "first": "Tommy",
-      "last": "Novak",
-      "gp": 22,
-      "g": 8,
-      "a": 8,
-      "p": 16
-     },
-     {
-      "first": "Rickard",
-      "last": "Rakell",
-      "gp": 22,
-      "g": 8,
-      "a": 5,
-      "p": 13
-     }
-    ]
-   },
-   "a": {
-    "n": 16,
-    "who": [
-     {
-      "first": "Erik",
-      "last": "Karlsson",
-      "gp": 22,
-      "g": 3,
-      "a": 16,
-      "p": 19
-     }
-    ]
-   },
-   "p": {
-    "n": 19,
-    "who": [
-     {
-      "first": "Erik",
-      "last": "Karlsson",
-      "gp": 22,
-      "g": 3,
-      "a": 16,
-      "p": 19
-     }
-    ]
-   }
-  },
-  "SEA": {
-   "g": {
-    "n": 8,
-    "who": [
-     {
-      "first": "Berkly",
-      "last": "Catton",
-      "gp": 20,
-      "g": 8,
-      "a": 9,
-      "p": 17
-     },
-     {
-      "first": "Frederick",
-      "last": "Gaudreau",
-      "gp": 20,
-      "g": 8,
-      "a": 4,
-      "p": 12
-     }
-    ]
-   },
-   "a": {
-    "n": 12,
-    "who": [
-     {
       "first": "Brandon",
       "last": "Montour",
-      "gp": 19,
-      "g": 3,
-      "a": 12,
-      "p": 15
-     }
-    ]
-   },
-   "p": {
-    "n": 17,
-    "who": [
-     {
-      "first": "Berkly",
-      "last": "Catton",
-      "gp": 20,
+      "gp": 27,
       "g": 8,
-      "a": 9,
-      "p": 17
+      "a": 16,
+      "p": 24
      }
     ]
    }
   },
   "SJS": {
    "g": {
-    "n": 10,
+    "n": 15,
     "who": [
      {
       "first": "Macklin",
       "last": "Celebrini",
-      "gp": 23,
-      "g": 10,
-      "a": 19,
-      "p": 29
+      "gp": 31,
+      "g": 15,
+      "a": 26,
+      "p": 41
      }
     ]
    },
    "a": {
-    "n": 19,
+    "n": 26,
     "who": [
      {
       "first": "Macklin",
       "last": "Celebrini",
-      "gp": 23,
-      "g": 10,
-      "a": 19,
-      "p": 29
+      "gp": 31,
+      "g": 15,
+      "a": 26,
+      "p": 41
      }
     ]
    },
    "p": {
-    "n": 29,
+    "n": 41,
     "who": [
      {
       "first": "Macklin",
       "last": "Celebrini",
-      "gp": 23,
-      "g": 10,
-      "a": 19,
-      "p": 29
+      "gp": 31,
+      "g": 15,
+      "a": 26,
+      "p": 41
      }
     ]
    }
   },
   "STL": {
    "g": {
-    "n": 13,
+    "n": 16,
     "who": [
      {
       "first": "Jimmy",
       "last": "Snuggerud",
-      "gp": 23,
-      "g": 13,
-      "a": 5,
-      "p": 18
+      "gp": 27,
+      "g": 16,
+      "a": 8,
+      "p": 24
      }
     ]
    },
    "a": {
-    "n": 18,
+    "n": 26,
     "who": [
      {
       "first": "Robert",
       "last": "Thomas",
-      "gp": 23,
-      "g": 5,
-      "a": 18,
-      "p": 23
+      "gp": 30,
+      "g": 6,
+      "a": 26,
+      "p": 32
      }
     ]
    },
    "p": {
-    "n": 23,
+    "n": 32,
     "who": [
      {
       "first": "Robert",
       "last": "Thomas",
-      "gp": 23,
-      "g": 5,
-      "a": 18,
-      "p": 23
+      "gp": 30,
+      "g": 6,
+      "a": 26,
+      "p": 32
      }
     ]
    }
   },
   "TBL": {
    "g": {
-    "n": 13,
+    "n": 15,
     "who": [
      {
       "first": "Jake",
       "last": "Guentzel",
-      "gp": 22,
-      "g": 13,
-      "a": 14,
-      "p": 27
-     },
-     {
-      "first": "Brandon",
-      "last": "Hagel",
-      "gp": 20,
-      "g": 13,
-      "a": 11,
-      "p": 24
-     }
-    ]
-   },
-   "a": {
-    "n": 22,
-    "who": [
-     {
-      "first": "Nikita",
-      "last": "Kucherov",
-      "gp": 22,
-      "g": 9,
-      "a": 22,
-      "p": 31
-     }
-    ]
-   },
-   "p": {
-    "n": 31,
-    "who": [
-     {
-      "first": "Nikita",
-      "last": "Kucherov",
-      "gp": 22,
-      "g": 9,
-      "a": 22,
-      "p": 31
-     }
-    ]
-   }
-  },
-  "TOR": {
-   "g": {
-    "n": 14,
-    "who": [
-     {
-      "first": "Auston",
-      "last": "Matthews",
-      "gp": 25,
-      "g": 14,
-      "a": 19,
+      "gp": 28,
+      "g": 15,
+      "a": 18,
       "p": 33
      }
     ]
    },
    "a": {
-    "n": 19,
+    "n": 23,
     "who": [
      {
-      "first": "Auston",
-      "last": "Matthews",
-      "gp": 25,
-      "g": 14,
-      "a": 19,
+      "first": "Nikita",
+      "last": "Kucherov",
+      "gp": 26,
+      "g": 10,
+      "a": 23,
       "p": 33
      }
     ]
@@ -1162,150 +1145,35 @@
     "n": 33,
     "who": [
      {
-      "first": "Auston",
-      "last": "Matthews",
-      "gp": 25,
-      "g": 14,
-      "a": 19,
+      "first": "Nikita",
+      "last": "Kucherov",
+      "gp": 26,
+      "g": 10,
+      "a": 23,
+      "p": 33
+     },
+     {
+      "first": "Jake",
+      "last": "Guentzel",
+      "gp": 28,
+      "g": 15,
+      "a": 18,
       "p": 33
      }
     ]
    }
   },
-  "UTA": {
+  "TOR": {
    "g": {
-    "n": 12,
+    "n": 15,
     "who": [
      {
-      "first": "Logan",
-      "last": "Cooley",
-      "gp": 21,
-      "g": 12,
-      "a": 13,
-      "p": 25
-     }
-    ]
-   },
-   "a": {
-    "n": 24,
-    "who": [
-     {
-      "first": "Clayton",
-      "last": "Keller",
-      "gp": 23,
-      "g": 5,
-      "a": 24,
-      "p": 29
-     }
-    ]
-   },
-   "p": {
-    "n": 29,
-    "who": [
-     {
-      "first": "Clayton",
-      "last": "Keller",
-      "gp": 23,
-      "g": 5,
-      "a": 24,
-      "p": 29
-     }
-    ]
-   }
-  },
-  "VAN": {
-   "g": {
-    "n": 8,
-    "who": [
-     {
-      "first": "Brock",
-      "last": "Boeser",
-      "gp": 25,
-      "g": 8,
-      "a": 19,
-      "p": 27
-     }
-    ]
-   },
-   "a": {
-    "n": 19,
-    "who": [
-     {
-      "first": "Brock",
-      "last": "Boeser",
-      "gp": 25,
-      "g": 8,
-      "a": 19,
-      "p": 27
-     }
-    ]
-   },
-   "p": {
-    "n": 27,
-    "who": [
-     {
-      "first": "Brock",
-      "last": "Boeser",
-      "gp": 25,
-      "g": 8,
-      "a": 19,
-      "p": 27
-     }
-    ]
-   }
-  },
-  "VGK": {
-   "g": {
-    "n": 11,
-    "who": [
-     {
-      "first": "Mark",
-      "last": "Stone",
-      "gp": 25,
-      "g": 11,
-      "a": 12,
-      "p": 23
-     }
-    ]
-   },
-   "a": {
-    "n": 23,
-    "who": [
-     {
-      "first": "Mitch",
-      "last": "Marner",
-      "gp": 23,
-      "g": 4,
-      "a": 23,
-      "p": 27
-     }
-    ]
-   },
-   "p": {
-    "n": 31,
-    "who": [
-     {
-      "first": "Jack",
-      "last": "Eichel",
-      "gp": 25,
-      "g": 9,
+      "first": "Auston",
+      "last": "Matthews",
+      "gp": 31,
+      "g": 15,
       "a": 22,
-      "p": 31
-     }
-    ]
-   }
-  },
-  "WPG": {
-   "g": {
-    "n": 19,
-    "who": [
-     {
-      "first": "Kyle",
-      "last": "Connor",
-      "gp": 24,
-      "g": 19,
-      "a": 11,
-      "p": 30
+      "p": 37
      }
     ]
    },
@@ -1313,9 +1181,91 @@
     "n": 22,
     "who": [
      {
-      "first": "Mark",
-      "last": "Scheifele",
-      "gp": 24,
+      "first": "Auston",
+      "last": "Matthews",
+      "gp": 31,
+      "g": 15,
+      "a": 22,
+      "p": 37
+     }
+    ]
+   },
+   "p": {
+    "n": 37,
+    "who": [
+     {
+      "first": "Auston",
+      "last": "Matthews",
+      "gp": 31,
+      "g": 15,
+      "a": 22,
+      "p": 37
+     }
+    ]
+   }
+  },
+  "UTA": {
+   "g": {
+    "n": 16,
+    "who": [
+     {
+      "first": "Logan",
+      "last": "Cooley",
+      "gp": 28,
+      "g": 16,
+      "a": 16,
+      "p": 32
+     }
+    ]
+   },
+   "a": {
+    "n": 25,
+    "who": [
+     {
+      "first": "Clayton",
+      "last": "Keller",
+      "gp": 31,
+      "g": 8,
+      "a": 25,
+      "p": 33
+     }
+    ]
+   },
+   "p": {
+    "n": 33,
+    "who": [
+     {
+      "first": "Clayton",
+      "last": "Keller",
+      "gp": 31,
+      "g": 8,
+      "a": 25,
+      "p": 33
+     }
+    ]
+   }
+  },
+  "VAN": {
+   "g": {
+    "n": 10,
+    "who": [
+     {
+      "first": "Jonathan",
+      "last": "Lekkerim\u00e4ki",
+      "gp": 32,
+      "g": 10,
+      "a": 13,
+      "p": 23
+     }
+    ]
+   },
+   "a": {
+    "n": 22,
+    "who": [
+     {
+      "first": "Brock",
+      "last": "Boeser",
+      "gp": 32,
       "g": 8,
       "a": 22,
       "p": 30
@@ -1326,61 +1276,143 @@
     "n": 30,
     "who": [
      {
-      "first": "Mark",
-      "last": "Scheifele",
-      "gp": 24,
+      "first": "Brock",
+      "last": "Boeser",
+      "gp": 32,
       "g": 8,
       "a": 22,
       "p": 30
-     },
+     }
+    ]
+   }
+  },
+  "VGK": {
+   "g": {
+    "n": 13,
+    "who": [
+     {
+      "first": "Jack",
+      "last": "Eichel",
+      "gp": 31,
+      "g": 13,
+      "a": 26,
+      "p": 39
+     }
+    ]
+   },
+   "a": {
+    "n": 31,
+    "who": [
+     {
+      "first": "Mitch",
+      "last": "Marner",
+      "gp": 29,
+      "g": 5,
+      "a": 31,
+      "p": 36
+     }
+    ]
+   },
+   "p": {
+    "n": 39,
+    "who": [
+     {
+      "first": "Jack",
+      "last": "Eichel",
+      "gp": 31,
+      "g": 13,
+      "a": 26,
+      "p": 39
+     }
+    ]
+   }
+  },
+  "WPG": {
+   "g": {
+    "n": 22,
+    "who": [
      {
       "first": "Kyle",
       "last": "Connor",
-      "gp": 24,
-      "g": 19,
-      "a": 11,
-      "p": 30
+      "gp": 32,
+      "g": 22,
+      "a": 17,
+      "p": 39
+     }
+    ]
+   },
+   "a": {
+    "n": 27,
+    "who": [
+     {
+      "first": "Mark",
+      "last": "Scheifele",
+      "gp": 32,
+      "g": 10,
+      "a": 27,
+      "p": 37
+     }
+    ]
+   },
+   "p": {
+    "n": 39,
+    "who": [
+     {
+      "first": "Kyle",
+      "last": "Connor",
+      "gp": 32,
+      "g": 22,
+      "a": 17,
+      "p": 39
      }
     ]
    }
   },
   "WSH": {
    "g": {
-    "n": 14,
+    "n": 16,
     "who": [
      {
       "first": "Alex",
       "last": "Tuch",
-      "gp": 21,
-      "g": 14,
-      "a": 3,
-      "p": 17
+      "gp": 27,
+      "g": 16,
+      "a": 7,
+      "p": 23
      }
     ]
    },
    "a": {
-    "n": 14,
+    "n": 16,
     "who": [
+     {
+      "first": "Cole",
+      "last": "Hutson",
+      "gp": 27,
+      "g": 10,
+      "a": 16,
+      "p": 26
+     },
      {
       "first": "Dylan",
       "last": "Strome",
-      "gp": 21,
-      "g": 4,
-      "a": 14,
-      "p": 18
+      "gp": 27,
+      "g": 7,
+      "a": 16,
+      "p": 23
      }
     ]
    },
    "p": {
-    "n": 18,
+    "n": 26,
     "who": [
      {
-      "first": "Dylan",
-      "last": "Strome",
-      "gp": 21,
-      "g": 4,
-      "a": 14,
-      "p": 18
+      "first": "Cole",
+      "last": "Hutson",
+      "gp": 27,
+      "g": 10,
+      "a": 16,
+      "p": 26
      }
     ]
    }
@@ -1391,381 +1423,381 @@
    [
     "Leon Draisaitl",
     "EDM",
-    22
+    28
    ],
    [
     "Cutter Gauthier",
     "ANA",
-    21
+    25
    ],
    [
     "Kyle Connor",
     "WPG",
-    19
+    22
    ],
    [
     "Kirill Kaprizov",
     "MIN",
+    20
+   ],
+   [
+    "Artturi Lehkonen",
+    "COL",
+    20
+   ],
+   [
+    "Connor McDavid",
+    "EDM",
     18
    ],
    [
     "Tage Thompson",
     "BUF",
+    17
+   ],
+   [
+    "Steven Stamkos",
+    "NSH",
+    17
+   ],
+   [
+    "Vasily Podkolzin",
+    "EDM",
+    17
+   ],
+   [
+    "Matt Boldy",
+    "MIN",
+    16
+   ],
+   [
+    "Tim St\u00fctzle",
+    "OTT",
+    16
+   ],
+   [
+    "Logan Cooley",
+    "UTA",
+    16
+   ],
+   [
+    "Jack Quinn",
+    "BUF",
+    16
+   ],
+   [
+    "Jimmy Snuggerud",
+    "STL",
+    16
+   ],
+   [
+    "Alex Tuch",
+    "WSH",
+    16
+   ],
+   [
+    "Jack Hughes",
+    "NJD",
     15
    ],
    [
-    "Artturi Lehkonen",
-    "COL",
+    "Macklin Celebrini",
+    "SJS",
+    15
+   ],
+   [
+    "Sebastian Aho",
+    "CAR",
+    15
+   ],
+   [
+    "Mikko Rantanen",
+    "DAL",
+    15
+   ],
+   [
+    "Jason Robertson",
+    "DAL",
     15
    ],
    [
     "Auston Matthews",
     "TOR",
-    14
-   ],
-   [
-    "Matt Boldy",
-    "MIN",
-    14
-   ],
-   [
-    "Alex Tuch",
-    "WSH",
-    14
-   ],
-   [
-    "Connor McDavid",
-    "EDM",
-    13
-   ],
-   [
-    "Sebastian Aho",
-    "CAR",
-    13
-   ],
-   [
-    "Tim St\u00fctzle",
-    "OTT",
-    13
-   ],
-   [
-    "Jake Guentzel",
-    "TBL",
-    13
-   ],
-   [
-    "Brandon Hagel",
-    "TBL",
-    13
-   ],
-   [
-    "Andrei Svechnikov",
-    "CAR",
-    13
-   ],
-   [
-    "Vasily Podkolzin",
-    "EDM",
-    13
-   ],
-   [
-    "Jimmy Snuggerud",
-    "STL",
-    13
-   ],
-   [
-    "Evan Bouchard",
-    "EDM",
-    12
+    15
    ],
    [
     "Beckett Sennecke",
     "ANA",
-    12
+    15
    ],
    [
-    "Logan Cooley",
-    "UTA",
-    12
+    "Jake Guentzel",
+    "TBL",
+    15
    ],
    [
-    "Steven Stamkos",
-    "NSH",
-    12
+    "Roman Kantserov",
+    "CHI",
+    15
    ],
    [
-    "Jack Quinn",
-    "BUF",
-    12
-   ],
-   [
-    "Sam Reinhart",
-    "FLA",
-    12
-   ],
-   [
-    "Drake Batherson",
-    "OTT",
-    12
-   ],
-   [
-    "Cole Caufield",
-    "MTL",
-    12
+    "Evan Bouchard",
+    "EDM",
+    13
    ]
   ],
   "a": [
    [
     "Connor McDavid",
     "EDM",
-    44
-   ],
-   [
-    "Kirill Kaprizov",
-    "MIN",
-    27
+    51
    ],
    [
     "Evan Bouchard",
     "EDM",
-    26
+    36
    ],
    [
-    "Quinn Hughes",
+    "Kirill Kaprizov",
     "MIN",
-    26
-   ],
-   [
-    "Matthew Tkachuk",
-    "FLA",
-    25
-   ],
-   [
-    "Leon Draisaitl",
-    "EDM",
-    24
-   ],
-   [
-    "Clayton Keller",
-    "UTA",
-    24
-   ],
-   [
-    "Jackson LaCombe",
-    "ANA",
-    24
+    31
    ],
    [
     "Mitch Marner",
     "VGK",
+    31
+   ],
+   [
+    "Matthew Tkachuk",
+    "FLA",
+    30
+   ],
+   [
+    "Jackson LaCombe",
+    "ANA",
+    30
+   ],
+   [
+    "Leon Draisaitl",
+    "EDM",
+    28
+   ],
+   [
+    "Quinn Hughes",
+    "MIN",
+    28
+   ],
+   [
+    "Adam Fox",
+    "NYR",
+    28
+   ],
+   [
+    "Jack Hughes",
+    "NJD",
+    27
+   ],
+   [
+    "Mark Scheifele",
+    "WPG",
+    27
+   ],
+   [
+    "Mikael Granlund",
+    "ANA",
+    27
+   ],
+   [
+    "Macklin Celebrini",
+    "SJS",
+    26
+   ],
+   [
+    "Jack Eichel",
+    "VGK",
+    26
+   ],
+   [
+    "Robert Thomas",
+    "STL",
+    26
+   ],
+   [
+    "Clayton Keller",
+    "UTA",
+    25
+   ],
+   [
+    "Roman Josi",
+    "NSH",
+    25
+   ],
+   [
+    "Seth Jones",
+    "FLA",
+    25
+   ],
+   [
+    "Sebastian Aho",
+    "CAR",
+    23
+   ],
+   [
+    "Filip Forsberg",
+    "NSH",
     23
    ],
    [
     "Nikita Kucherov",
     "TBL",
-    22
-   ],
-   [
-    "Jack Eichel",
-    "VGK",
-    22
-   ],
-   [
-    "Mark Scheifele",
-    "WPG",
-    22
+    23
    ],
    [
     "Leo Carlsson",
     "ANA",
+    23
+   ],
+   [
+    "Erik Karlsson",
+    "PIT",
+    23
+   ],
+   [
+    "Mikko Rantanen",
+    "DAL",
     22
    ],
    [
-    "Seth Jones",
-    "FLA",
+    "Jason Robertson",
+    "DAL",
     22
-   ],
-   [
-    "Adam Fox",
-    "NYR",
-    22
-   ],
-   [
-    "Roman Josi",
-    "NSH",
-    21
-   ],
-   [
-    "David Pastrnak",
-    "BOS",
-    20
-   ],
-   [
-    "Nathan MacKinnon",
-    "COL",
-    20
-   ],
-   [
-    "Auston Matthews",
-    "TOR",
-    19
-   ],
-   [
-    "Sebastian Aho",
-    "CAR",
-    19
-   ],
-   [
-    "Jack Hughes",
-    "NJD",
-    19
-   ],
-   [
-    "Macklin Celebrini",
-    "SJS",
-    19
-   ],
-   [
-    "Brock Boeser",
-    "VAN",
-    19
-   ],
-   [
-    "Lane Hutson",
-    "MTL",
-    19
-   ],
-   [
-    "Tim St\u00fctzle",
-    "OTT",
-    18
    ]
   ],
   "p": [
    [
     "Connor McDavid",
     "EDM",
-    57
+    69
    ],
    [
     "Leon Draisaitl",
     "EDM",
-    46
+    56
    ],
    [
     "Kirill Kaprizov",
     "MIN",
-    45
+    51
    ],
    [
     "Evan Bouchard",
     "EDM",
-    38
-   ],
-   [
-    "Quinn Hughes",
-    "MIN",
-    34
-   ],
-   [
-    "Auston Matthews",
-    "TOR",
-    33
-   ],
-   [
-    "Sebastian Aho",
-    "CAR",
-    32
-   ],
-   [
-    "Matthew Tkachuk",
-    "FLA",
-    32
-   ],
-   [
-    "David Pastrnak",
-    "BOS",
-    31
-   ],
-   [
-    "Tim St\u00fctzle",
-    "OTT",
-    31
-   ],
-   [
-    "Nikita Kucherov",
-    "TBL",
-    31
-   ],
-   [
-    "Jack Eichel",
-    "VGK",
-    31
-   ],
-   [
-    "Cutter Gauthier",
-    "ANA",
-    30
-   ],
-   [
-    "Nathan MacKinnon",
-    "COL",
-    30
-   ],
-   [
-    "Mark Scheifele",
-    "WPG",
-    30
-   ],
-   [
-    "Kyle Connor",
-    "WPG",
-    30
-   ],
-   [
-    "Leo Carlsson",
-    "ANA",
-    29
-   ],
-   [
-    "Matt Boldy",
-    "MIN",
-    29
+    49
    ],
    [
     "Jack Hughes",
     "NJD",
-    29
+    42
    ],
    [
     "Macklin Celebrini",
     "SJS",
-    29
+    41
    ],
    [
-    "Clayton Keller",
-    "UTA",
-    29
+    "Jack Eichel",
+    "VGK",
+    39
+   ],
+   [
+    "Kyle Connor",
+    "WPG",
+    39
+   ],
+   [
+    "Sebastian Aho",
+    "CAR",
+    38
+   ],
+   [
+    "Cutter Gauthier",
+    "ANA",
+    37
    ],
    [
     "Mikko Rantanen",
     "DAL",
-    27
+    37
    ],
    [
-    "Jake Guentzel",
-    "TBL",
-    27
+    "Jason Robertson",
+    "DAL",
+    37
    ],
    [
-    "Brock Boeser",
-    "VAN",
-    27
+    "Matthew Tkachuk",
+    "FLA",
+    37
+   ],
+   [
+    "Matt Boldy",
+    "MIN",
+    37
+   ],
+   [
+    "Tim St\u00fctzle",
+    "OTT",
+    37
+   ],
+   [
+    "Auston Matthews",
+    "TOR",
+    37
+   ],
+   [
+    "Mark Scheifele",
+    "WPG",
+    37
+   ],
+   [
+    "Mikael Granlund",
+    "ANA",
+    36
+   ],
+   [
+    "Quinn Hughes",
+    "MIN",
+    36
    ],
    [
     "Mitch Marner",
     "VGK",
-    27
+    36
+   ],
+   [
+    "Filip Forsberg",
+    "NSH",
+    35
+   ],
+   [
+    "Beckett Sennecke",
+    "ANA",
+    33
+   ],
+   [
+    "David Pastrnak",
+    "BOS",
+    33
+   ],
+   [
+    "Nikita Kucherov",
+    "TBL",
+    33
+   ],
+   [
+    "Jake Guentzel",
+    "TBL",
+    33
    ]
   ]
  }
