@@ -256,7 +256,8 @@ def add_team_stats(data):
             data["S"], data["Sseason"] = S, lbl
             return len(S)
         errs.append(f"only {len(S)} teams")
-    # fallback: record + goals per game from the standings feed (a different NHL host); keep the last good PP%/PK%
+    # fallback: record + goals per game from the standings feed (a different NHL host);
+    # PP%/PK% added up from every game's box score on that same host; the last good PP%/PK% only if that fails too
     old = data.get("S") if data.get("Sseason") == lbl else {}
     S = {}
     for r in get("https://api-web.nhle.com/v1/standings/now")["standings"]:
@@ -266,8 +267,58 @@ def add_team_stats(data):
                  round(r["goalAgainst"] / gp, 2) if gp else 0, prev[5], prev[6]]
     if len(S) < 32:
         raise RuntimeError(f"stats feed: {'; '.join(errs)}; standings fallback had {len(S)} teams")
-    data["S"], data["Sseason"] = S, lbl
-    raise PartialStats(f"{len(S)} team(s) from standings, PP/PK kept from last good pull (stats feed: {errs[0]})")
+    try:
+        thru, T = add_special_teams(data, lbl)
+        for ab, (ppg, ppo, shga, sho) in T.items():
+            if ab in S:
+                S[ab][5] = round(100 * ppg / ppo, 1) if ppo else 0
+                S[ab][6] = round(100 * (1 - shga / sho), 1) if sho else 0
+        data["S"], data["Sseason"] = S, lbl
+        return f"{len(S)} team(s) (standings + box scores thru {thru}; stats feed down: {errs[0]})"
+    except Exception as e:
+        data["S"], data["Sseason"] = S, lbl
+        raise PartialStats(f"{len(S)} team(s) from standings, PP/PK kept from last good pull "
+                           f"(stats feed: {errs[0]}; box scores: {e})")
+
+
+def special_teams(gid):
+    """[(away PP goals, away PP chances), (home PP goals, home PP chances)] from a game's right-rail team stats."""
+    rr = get(f"https://api-web.nhle.com/v1/gamecenter/{gid}/right-rail")
+    for s in rr.get("teamGameStats", []):
+        if s.get("category") in ("powerPlay", "powerPlayConversion") and "/" in str(s.get("awayValue")):
+            a, h = (str(s[k]).split("/") for k in ("awayValue", "homeValue"))
+            return (int(a[0]), int(a[1])), (int(h[0]), int(h[1]))
+    raise RuntimeError(f"no powerPlay in right-rail for game {gid}")
+
+
+def add_special_teams(data, lbl):
+    """Running PP/PK totals per team this season, from every final regular-season game. Fetches only new days.
+    PST = {"season", "thru", "t": {team: [PP goals, PP chances, PP goals allowed, times shorthanded]}}"""
+    from concurrent.futures import ThreadPoolExecutor
+    pst = data.get("PST")
+    if not pst or pst.get("season") != lbl:
+        start = (data.get("RG") or {}).get("g", [[None]])[0][0] or "2026-09-29"
+        pst = {"season": lbl, "thru": (datetime.strptime(start, "%Y-%m-%d").date() - timedelta(days=1)).isoformat(), "t": {}}
+    data["PST"] = pst   # keep finished days even if a later day fails
+    d = datetime.strptime(pst["thru"], "%Y-%m-%d").date() + timedelta(days=1)
+    end = datetime.now(ET).date() - timedelta(days=1)
+    with ThreadPoolExecutor(8) as ex:
+        while d <= end:
+            day = d.isoformat()
+            games = [g for g in get(f"https://api-web.nhle.com/v1/score/{day}").get("games", []) if g.get("gameType") == 2]
+            if any(g.get("gameState") not in ("OFF", "FINAL") for g in games):
+                break
+            res = list(ex.map(lambda g: special_teams(g["id"]), games))
+            for g, ((apg, apo), (hpg, hpo)) in zip(games, res):
+                a, h = g["awayTeam"]["abbrev"], g["homeTeam"]["abbrev"]
+                for t, pg, po, og, oo in ((a, apg, apo, hpg, hpo), (h, hpg, hpo, apg, apo)):
+                    row = pst["t"].setdefault(t, [0, 0, 0, 0])
+                    row[0] += pg; row[1] += po; row[2] += og; row[3] += oo
+            pst["thru"] = day
+            d += timedelta(days=1)
+    if len(pst["t"]) < 32:
+        raise RuntimeError(f"box-score totals for only {len(pst['t'])} teams")
+    return pst["thru"], pst["t"]
 
 
 class PartialStats(Exception):
@@ -407,7 +458,8 @@ def main():
         except Exception as e:
             notes.append(f"leaders skipped: {e}")
         try:
-            notes.append(f"team stats for {add_team_stats(data)} team(s)")
+            n = add_team_stats(data)
+            notes.append(f"team stats for {n}" + (" team(s)" if isinstance(n, int) else ""))
         except PartialStats as e:
             notes.append(f"team stats partial: {e}")
         except Exception as e:
