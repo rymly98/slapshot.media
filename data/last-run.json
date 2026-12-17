@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "time": "05:46 ET",
+ "time": "11:18 ET",
  "event": "workflow_dispatch",
- "result": "CHANGED: logged 4 result(s) for 2026-12-16; loaded 8 game(s) for 2026-12-17; leaders for 16 team(s); team stats skipped: HTTP Error 400: Bad Request; standings for 32 team(s); race thru 2026-12-16 (550 games); playoff odds over 794 games; lines found for 8/8 game(s)"
+ "result": "CHANGED: logged 0 result(s) for 2026-12-16; leaders for 16 team(s); team stats skipped: HTTP Error 400: Bad Request; standings for 32 team(s); race thru 2026-12-16 (550 games); playoff odds over 794 games; lines found for 8/8 game(s)"
 }
