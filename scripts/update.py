@@ -226,19 +226,63 @@ def add_leaders(data):
 def add_team_stats(data):
     """This season's team stats for The Numbers dropdown: W, L, OTL, GF/G, GA/G, PP%, PK%."""
     sid, lbl = leader_season(data["gameday"])
-    tri = {t["id"]: t["triCode"] for t in get("https://api.nhle.com/stats/rest/en/team")["data"]}
-    rows = get("https://api.nhle.com/stats/rest/en/team/summary?isAggregate=false&isGame=false&limit=-1"
-               f"&cayenneExp=seasonId={sid}%20and%20gameTypeId=2")["data"]
-    S = {}
-    for r in rows:
-        ab = tri.get(r["teamId"])
-        if not ab:
+    base = "https://api.nhle.com/stats/rest/en/team/summary"
+    exp = f"cayenneExp=seasonId={sid}%20and%20gameTypeId=2"
+    sort = "sort=%5B%7B%22property%22:%22points%22,%22direction%22:%22DESC%22%7D%5D"
+    variants = [  # the stats feed sometimes starts rejecting one form of the query (HTTP 400): try the forms NHL.com uses
+        f"{base}?isAggregate=false&isGame=false&limit=-1&{exp}",
+        f"{base}?isAggregate=false&isGame=false&{sort}&start=0&limit=50&{exp}",
+        f"{base}?isAggregate=false&isGame=false&{sort}&start=0&limit=50&factCayenneExp=gamesPlayed%3E=1&{exp}",
+        f"{base}?{exp}",
+    ]
+    errs = []
+    try:
+        tri = {t["id"]: t["triCode"] for t in get("https://api.nhle.com/stats/rest/en/team")["data"]}
+    except Exception as e:
+        tri, errs = {}, [f"team list: {http_err(e)}"]
+    for url in variants if tri else []:
+        try:
+            rows = get(url)["data"]
+        except Exception as e:
+            errs.append(http_err(e))
             continue
-        S[ab] = [r["wins"], r["losses"], r["otLosses"], round(r["goalsForPerGame"], 2), round(r["goalsAgainstPerGame"], 2),
-                 round((r["powerPlayPct"] or 0) * 100, 1), round((r["penaltyKillPct"] or 0) * 100, 1)]
-    if len(S) >= 32:
-        data["S"], data["Sseason"] = S, lbl
-    return len(S)
+        S = {}
+        for r in rows:
+            ab = tri.get(r["teamId"])
+            if ab:
+                S[ab] = [r["wins"], r["losses"], r["otLosses"], round(r["goalsForPerGame"], 2), round(r["goalsAgainstPerGame"], 2),
+                         round((r["powerPlayPct"] or 0) * 100, 1), round((r["penaltyKillPct"] or 0) * 100, 1)]
+        if len(S) >= 32:
+            data["S"], data["Sseason"] = S, lbl
+            return len(S)
+        errs.append(f"only {len(S)} teams")
+    # fallback: record + goals per game from the standings feed (a different NHL host); keep the last good PP%/PK%
+    old = data.get("S") if data.get("Sseason") == lbl else {}
+    S = {}
+    for r in get("https://api-web.nhle.com/v1/standings/now")["standings"]:
+        ab, gp = r["teamAbbrev"]["default"], r["gamesPlayed"] or 0
+        prev = (old or {}).get(ab) or [0] * 7
+        S[ab] = [r["wins"], r["losses"], r["otLosses"], round(r["goalFor"] / gp, 2) if gp else 0,
+                 round(r["goalAgainst"] / gp, 2) if gp else 0, prev[5], prev[6]]
+    if len(S) < 32:
+        raise RuntimeError(f"stats feed: {'; '.join(errs)}; standings fallback had {len(S)} teams")
+    data["S"], data["Sseason"] = S, lbl
+    raise PartialStats(f"{len(S)} team(s) from standings, PP/PK kept from last good pull (stats feed: {errs[0]})")
+
+
+class PartialStats(Exception):
+    pass
+
+
+def http_err(e):
+    """The error plus the first bit of the response body, so the commit message says what the feed objected to."""
+    body = ""
+    if hasattr(e, "read"):
+        try:
+            body = e.read().decode("utf-8", "replace").strip().replace("\n", " ")[:160]
+        except Exception:
+            pass
+    return f"{e}{' — ' + body if body else ''}"
 
 
 def add_standings(data):
@@ -364,6 +408,8 @@ def main():
             notes.append(f"leaders skipped: {e}")
         try:
             notes.append(f"team stats for {add_team_stats(data)} team(s)")
+        except PartialStats as e:
+            notes.append(f"team stats partial: {e}")
         except Exception as e:
             notes.append(f"team stats skipped: {e}")
     if mode == "morning" or "ST" not in data:
