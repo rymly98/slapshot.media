@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "time": "05:46 ET",
  "event": "workflow_dispatch",
- "result": "CHANGED: logged 11 result(s) for 2026-12-22; loaded 11 game(s) for 2026-12-26; leaders for 22 team(s); team stats for 32 team(s) (standings + box scores thru 2026-12-22; stats feed down: HTTP Error 400: Bad Request \u2014 {\"message\":\"Unsupported request (SEASON)\"}); standings for 32 team(s); race thru 2026-12-22 (600 games); playoff odds over 744 games; lines found for 11/11 game(s)"
+ "result": "CHANGED: logged 0 result(s) for 2026-12-23; leaders for 22 team(s); team stats for 32 team(s) (standings + box scores thru 2026-12-23; stats feed down: HTTP Error 400: Bad Request \u2014 {\"message\":\"Unsupported request (SEASON)\"}); standings for 32 team(s); race thru 2026-12-23 (600 games); playoff odds over 744 games; lines found for 11/11 game(s)"
 }
