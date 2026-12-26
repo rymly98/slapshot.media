@@ -5,7 +5,7 @@ evening:                   refresh lines only
 
 Writes data.json. The site (index.html) reads it. Never changes the formula.
 """
-import json, os, sys, unicodedata, urllib.request
+import json, os, re, sys, unicodedata, urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -51,6 +51,8 @@ def label(day, n, opening=False):
 
 # ---------- model (only used after the saved October picks run out) ----------
 BASE_FILE = os.path.join(ROOT, "data", "scores-2025-26.json")
+SPLIT_FROM = "2026-11-01"  # the model since Dec 26, 2026: this season's home/road splits from Nov 1 on (October dropped)
+SPLITS = {}                 # {team: [home GF/G, home GA/G, road GF/G, road GA/G]}, built from data["R"] each morning
 BASE_FROM = "2026-02-01"   # last season Feb-Apr; used by the Nov 1-25 blend (kept for tests). From Nov 26: this season only
 
 
@@ -65,6 +67,23 @@ def blend_base():
         b[a]["r"][0] += g["as"]; b[a]["r"][1] += g["hs"]; b[a]["r"][2] += 1
         b[h]["h"][0] += g["hs"]; b[h]["h"][1] += g["as"]; b[h]["h"][2] += 1
     return b
+
+
+def splits_since(data, start=SPLIT_FROM):
+    """Home/road GF and GA per game from every logged final since `start`: {team: [hGF, hGA, rGF, rGA]}."""
+    t = {}
+    for r in data.get("R", []):
+        if r["d"] < start:
+            continue
+        m = re.match(r"(\w+) (\d+) - (\w+) (\d+)", r["f"])
+        if not m:
+            continue
+        a, ag, h, hg = m.group(1), int(m.group(2)), m.group(3), int(m.group(4))
+        t.setdefault(h, [0, 0, 0, 0, 0, 0]); t.setdefault(a, [0, 0, 0, 0, 0, 0])
+        t[h][0] += hg; t[h][1] += ag; t[h][2] += 1
+        t[a][3] += ag; t[a][4] += hg; t[a][5] += 1
+    pg = lambda n, d: round(n / d, 3) if d else 0
+    return {k: [pg(v[0], v[2]), pg(v[1], v[2]), pg(v[3], v[5]), pg(v[4], v[5])] for k, v in t.items() if v[2] and v[5]}
 
 
 def model_games(day, split=True):
@@ -90,6 +109,9 @@ def model_games(day, split=True):
             rg, hgp = max(ba[2] + A["roadGamesPlayed"], 1), max(bh[2] + H["homeGamesPlayed"], 1)
             a_gf = (ba[0] + A["roadGoalsFor"]) / rg; a_ga = (ba[1] + A["roadGoalsAgainst"]) / rg
             h_gf = (bh[0] + H["homeGoalsFor"]) / hgp; h_ga = (bh[1] + H["homeGoalsAgainst"]) / hgp
+        elif split and a in SPLITS and h in SPLITS:   # since Dec 26: Nov 1 on only
+            a_gf, a_ga = SPLITS[a][2], SPLITS[a][3]
+            h_gf, h_ga = SPLITS[h][0], SPLITS[h][1]
         elif split:
             a_gf = A["roadGoalsFor"] / max(A["roadGamesPlayed"], 1); a_ga = A["roadGoalsAgainst"] / max(A["roadGamesPlayed"], 1)
             h_gf = H["homeGoalsFor"] / max(H["homeGamesPlayed"], 1); h_ga = H["homeGoalsAgainst"] / max(H["homeGamesPlayed"], 1)
@@ -345,10 +367,12 @@ def add_standings(data):
           r.get("regulationWins"), round(r.get("pointPctg") or 0, 3)] for r in rows]
     if len(t) >= 32:
         data["ST"] = {"asof": rows[0].get("date") or datetime.now(ET).date().isoformat(), "t": t}
-        # home/road splits per game (the model since Nov 26): [home GF, home GA, road GF, road GA]
+        # home/road splits per game: [home GF, home GA, road GF, road GA]. Since Dec 26: Nov 1 on (SPLITS); full season as fallback
         pg = lambda n, d: round(n / d, 3) if d else 0
-        data["SP"] = {r["teamAbbrev"]["default"]: [pg(r["homeGoalsFor"], r["homeGamesPlayed"]), pg(r["homeGoalsAgainst"], r["homeGamesPlayed"]),
-                                                   pg(r["roadGoalsFor"], r["roadGamesPlayed"]), pg(r["roadGoalsAgainst"], r["roadGamesPlayed"])] for r in rows}
+        full = {r["teamAbbrev"]["default"]: [pg(r["homeGoalsFor"], r["homeGamesPlayed"]), pg(r["homeGoalsAgainst"], r["homeGamesPlayed"]),
+                                             pg(r["roadGoalsFor"], r["roadGamesPlayed"]), pg(r["roadGoalsAgainst"], r["roadGamesPlayed"])] for r in rows}
+        data["SP"] = {k: SPLITS.get(k, v) for k, v in full.items()}
+        data["SPfrom"] = SPLIT_FROM
     return len(t)
 
 
@@ -440,6 +464,8 @@ def main():
         y = (today - timedelta(days=1)).isoformat()
         n = log_results(data, y)
         notes.append(f"logged {n} result(s) for {y}")
+    SPLITS.update(splits_since(data))
+    if mode == "morning":
         gd = next_game_day(today, picks)
         games = games_for(gd, picks) if gd else []
         # reload when the day changes, or when the picks no longer match the model (e.g. after a model change)

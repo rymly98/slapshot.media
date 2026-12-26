@@ -607,7 +607,8 @@ td{white-space:nowrap}
       <div class="dh">The data</div>
       <div class="dr"><span>October</span><span>Last season's home/road stats (Jan 1 on)</span></div>
       <div class="dr"><span>Nov 1–25</span><span>Home/road stats from last Feb–Apr plus every game this season</span></div>
-      <div class="dr on"><span>Nov 26 on</span><span>This season's home/road stats only</span></div>
+      <div class="dr"><span>Nov 26–Dec 25</span><span>This season's home/road stats only</span></div>
+      <div class="dr on"><span>Dec 26 on</span><span>This season's home/road stats from Nov 1 on (October dropped)</span></div>
     </div>
     <div class="mrec"><div class="mrec-k">Our record this season</div><div class="mrec-v" id="mrecv">—</div><button type="button" class="mrec-b" data-goto="record">Full results →</button></div>
     <p class="about-line">Enjoy the games.</p>
@@ -863,7 +864,7 @@ function poSeed(conf){
   return {divs,by,rest,opp};
 }
 function serP(x,y){
-  /* the model since Nov 26: this season's home/road splits; the team with more points gets home ice in games 1, 2, 5, 7 */
+  /* the model since Dec 26: this season's home/road splits from Nov 1 on; the team with more points gets home ice in games 1, 2, 5, 7 */
   if(typeof SP==="object"&&SP&&SP[x]&&SP[y]){
     const ix=t=>ST?ST.t.findIndex(r=>r[0]===t):0,pts=t=>{const r=ST&&ST.t.find(r=>r[0]===t);return r?r[7]:0;},xHome=pts(x)>pts(y)||(pts(x)===pts(y)&&ix(x)<=ix(y));
     const g=(h,a)=>{const hg=(SP[h][0]+SP[a][3])/2,ag=(SP[a][2]+SP[h][1])/2;return hg/(hg+ag);};
